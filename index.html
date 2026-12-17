@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html amp lang='id'>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SLOTION : Mingguan Mulus Bonus Gampang Respon Cepat Akses Ringan</title>
+  <meta name="description"
+    content="SLOTION kecil terbaik online merasakan secara untuk digital pengalaman win untuk platform tahun halaman serta tetap rasakan sistem peluang panduan performa." />
+  <link href="https://i.imgur.com/IA1VryV.jpeg" rel="icon" type="image/x-icon" />
+  <link rel="canonical" href="https://slotku.vercel.app/" />
+  <link rel="amphtml" href="" />
+  <link rel="alternate" href="https://slotku.vercel.app/" hreflang="id" />
+  <meta property="og:url" content="https://slotku.vercel.app/" />
+  <meta property="og:site_name" content="SLOT GACOR" />
+  <meta property="og:image:alt" content="SLOTION : Mingguan Mulus Bonus Gampang Respon Cepat Akses Ringan" />
+  <meta property="og:image" content="https://i.imgur.com/IA1VryV.jpeg" />
+  <link rel="preload" as="script" href="https://cdn.ampproject.org/v0.js" />
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style>
+  <noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+
+  <style amp-custom>
+
+    :root {
+      --gold: #f5c518;
+      --gold-dim: #c9a012;
+      --gold-glow: rgba(245, 197, 24, 0.4);
+      --red: #e8000d;
+      --red-glow: rgba(232, 0, 13, 0.5);
+      --bg: #050507;
+      --surface: rgba(255,255,255,0.03);
+      --border: rgba(245, 197, 24, 0.15);
+      --text: #f0e8c8;
+      --text-dim: rgba(240,232,200,0.5);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Share Tech Mono', monospace;
+      background: var(--bg);
+      min-height: 10vh;
+      overflow-x: hidden;
+    }
+
+    /* ── GRID BACKGROUND ── */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(245,197,24,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(245,197,24,0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      animation: grid-drift 20s linear infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+    @keyframes grid-drift {
+      0%   { background-position: 0 0; }
+      100% { background-position: 40px 40px; }
+    }
+
+    /* ── SCANLINES ── */
+    .scanlines {
+      position: fixed;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(0,0,0,0.15) 2px,
+        rgba(0,0,0,0.15) 4px
+      );
+      pointer-events: none;
+      z-index: 1;
+      animation: scan 8s linear infinite;
+    }
+    @keyframes scan {
+      0%   { background-position: 0 0; }
+      100% { background-position: 0 100vh; }
+    }
+
+    /* ── CORNER ACCENTS ── */
+    .corner {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      z-index: 2;
+      pointer-events: none;
+      opacity: 0.6;
+    }
+    .corner-tl { top: 12px; left: 12px; border-top: 2px solid var(--gold); border-left: 2px solid var(--gold); }
+    .corner-tr { top: 12px; right: 12px; border-top: 2px solid var(--gold); border-right: 2px solid var(--gold); }
+    .corner-bl { bottom: 12px; left: 12px; border-bottom: 2px solid var(--gold); border-left: 2px solid var(--gold); }
+    .corner-br { bottom: 12px; right: 12px; border-bottom: 2px solid var(--gold); border-right: 2px solid var(--gold); }
+
+    /* ── LAYOUT ── */
+    .container {
+      position: relative;
+      z-index: 10;
+      max-width: 420px;
+      min-height: 10vh;
+      margin: 0 auto;
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    /* ── TOP STATUS BAR ── */
+    .status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--surface);
+      animation: fade-in 0.6s ease forwards;
+      opacity: 0;
+      animation-delay: 0.1s;
+    }
+    .status-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #00ff88;
+      box-shadow: 0 0 8px #00ff88;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; box-shadow: 0 0 8px #00ff88; }
+      50%       { opacity: 0.4; box-shadow: 0 0 2px #00ff88; }
+    }
+    .status-text {
+      font-size: 10px;
+      color: #00ff88;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+    .status-id {
+      font-size: 9px;
+      color: var(--text-dim);
+      letter-spacing: 0.1em;
+    }
+
+    /* ── LOGO AREA ── */
+    .logo-wrap {
+      text-align: center;
+      animation: slide-down 0.7s cubic-bezier(0.23,1,0.32,1) forwards;
+      opacity: 0;
+      animation-delay: 0.25s;
+    }
+    @keyframes slide-down {
+      from { opacity: 0; transform: translateY(-20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .logo-wrap a { display: inline-block; }
+    .logo-wrap amp-img {
+      filter: drop-shadow(0 0 18px var(--gold-glow));
+      animation: logo-glow 3s ease-in-out infinite;
+    }
+    @keyframes logo-glow {
+      0%, 100% { filter: drop-shadow(0 0 12px var(--gold-glow)); }
+      50%       { filter: drop-shadow(0 0 28px rgba(245,197,24,0.7)); }
+    }
+
+    /* ── TAGLINE ── */
+    .tagline-wrap {
+      position: relative;
+      animation: fade-in 0.6s ease forwards;
+      opacity: 0;
+      animation-delay: 0.4s;
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .tagline-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .tagline-line::before {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold-dim));
+    }
+    .tagline-line::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to left, transparent, var(--gold-dim));
+    }
+    .tagline-text {
+      font-family: 'Orbitron', monospace;
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* typing animation for subtext */
+    .typing-text {
+      font-size: 11px;
+      color: var(--text-dim);
+      letter-spacing: 0.12em;
+      text-align: center;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid var(--gold);
+      width: 0;
+      animation:
+        type-reveal 2.5s steps(35, end) 0.8s forwards,
+        blink-cursor 0.8s step-end infinite;
+    }
+    @keyframes type-reveal {
+      from { width: 0; }
+      to   { width: 100%; }
+    }
+    @keyframes blink-cursor {
+      from, to { border-color: var(--gold); }
+      50%      { border-color: transparent; }
+    }
+
+    /* ── BANNER ── */
+    .banner-wrap {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      animation: slide-up 0.7s cubic-bezier(0.23,1,0.32,1) forwards;
+      opacity: 0;
+      animation-delay: 0.5s;
+    }
+    @keyframes slide-up {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .banner-wrap::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      z-index: 2;
+      pointer-events: none;
+    }
+    /* corner brackets on banner */
+    .banner-wrap::after {
+      content: '';
+      position: absolute;
+      top: 6px; left: 6px;
+      width: 20px; height: 20px;
+      border-top: 2px solid var(--gold);
+      border-left: 2px solid var(--gold);
+      z-index: 3;
+      pointer-events: none;
+    }
+    .banner-wrap amp-img {
+      display: block;
+      border-radius: 8px;
+    }
+    /* sweep shimmer */
+    .banner-shimmer {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(
+        110deg,
+        transparent 20%,
+        rgba(245,197,24,0.07) 50%,
+        transparent 80%
+      );
+      background-size: 200% 100%;
+      animation: shimmer 4s ease infinite;
+      pointer-events: none;
+    }
+    @keyframes shimmer {
+      0%   { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+
+    /* ── STATS ROW ── */
+    .stats-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
+      animation: fade-in 0.6s ease forwards;
+      opacity: 0;
+      animation-delay: 0.65s;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 6px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      animation: top-line 3s ease-in-out infinite;
+    }
+    @keyframes top-line {
+      0%, 100% { opacity: 0.4; }
+      50%       { opacity: 1; }
+    }
+    .stat-value {
+      font-family: 'Orbitron', monospace;
+      font-size: 14px;
+      font-weight: 900;
+      color: var(--gold);
+      display: block;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .stat-label {
+      font-size: 8px;
+      color: var(--text-dim);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    /* ── BUTTONS ── */
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      animation: slide-up 0.6s cubic-bezier(0.23,1,0.32,1) forwards;
+      opacity: 0;
+      animation-delay: 0.8s;
+    }
+
+    .btn {
+      display: block;
+      text-decoration: none;
+      text-align: center;
+      padding: 16px 20px;
+      border-radius: 6px;
+      font-family: 'Orbitron', monospace;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #c8000a 0%, #ff1a24 50%, #c8000a 100%);
+      color: #fff;
+      border: 1px solid rgba(255,60,60,0.4);
+      box-shadow:
+        0 0 20px rgba(232,0,13,0.35),
+        0 0 60px rgba(232,0,13,0.1),
+        inset 0 1px 0 rgba(255,255,255,0.15);
+    }
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      top: -2px; left: -100%;
+      width: 60%;
+      height: calc(100% + 4px);
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      animation: btn-sweep 3s ease 1.5s infinite;
+      transform: skewX(-15deg);
+    }
+    @keyframes btn-sweep {
+      0%   { left: -100%; }
+      60%  { left: 160%; }
+      100% { left: 160%; }
+    }
+
+    .btn-secondary {
+      background: rgba(245,197,24,0.06);
+      color: var(--gold);
+      border: 1px solid var(--gold-dim);
+      box-shadow:
+        0 0 20px rgba(245,197,24,0.1),
+        inset 0 1px 0 rgba(245,197,24,0.1);
+    }
+    .btn-secondary::before {
+      content: '';
+      position: absolute;
+      top: -2px; left: -100%;
+      width: 60%;
+      height: calc(100% + 4px);
+      background: linear-gradient(90deg, transparent, rgba(245,197,24,0.18), transparent);
+      animation: btn-sweep 3s ease 2.2s infinite;
+      transform: skewX(-15deg);
+    }
+
+    /* icon decorations inside buttons */
+    .btn-icon {
+      margin-right: 8px;
+      opacity: 0.8;
+    }
+
+    /* ── BOTTOM BAR ── */
+    .bottom-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      animation: fade-in 0.6s ease forwards;
+      opacity: 0;
+      animation-delay: 1s;
+    }
+    .bottom-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--border), transparent);
+    }
+    .copyright {
+      font-size: 9px;
+      color: var(--text-dim);
+      letter-spacing: 0.12em;
+      text-align: center;
+      padding: 0 10px;
+    }
+
+    /* ── HEX DECORATION ── */
+    .hex-deco {
+      position: fixed;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .hex-deco-1 {
+      top: -100px;
+      right: -100px;
+      background: radial-gradient(circle, rgba(245,197,24,0.05) 0%, transparent 70%);
+      animation: float-1 8s ease-in-out infinite;
+    }
+    .hex-deco-2 {
+      bottom: -100px;
+      left: -100px;
+      background: radial-gradient(circle, rgba(232,0,13,0.06) 0%, transparent 70%);
+      animation: float-2 10s ease-in-out infinite;
+    }
+    @keyframes float-1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50%       { transform: translate(-20px, 20px) scale(1.1); }
+    }
+    @keyframes float-2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50%       { transform: translate(20px, -20px) scale(1.08); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BG EFFECTS -->
+  <div class="bg-grid"></div>
+  <div class="scanlines"></div>
+  <div class="hex-deco hex-deco-1"></div>
+  <div class="hex-deco hex-deco-2"></div>
+
+  <!-- CORNER BRACKETS -->
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <div class="container">
+
+    <!-- STATUS BAR -->
+    <div class="status-bar">
+      <div style="display:flex;align-items:center;gap:7px;">
+        <span class="status-dot"></span>
+        <span class="status-text">SERVER ONLINE</span>
+      </div>
+      <span class="status-id">SLT-2026 // ID:8891</span>
+    </div>
+
+    <!-- LOGO -->
+    <div class="logo-wrap">
+      <a href="https://slotku.vercel.app/">
+        <amp-img
+          src="https://iili.io/C9R9Nne.gif"
+          alt="SLOT GACOR"
+          width="280" height="80"
+          layout="intrinsic">
+        </amp-img>
+      </a>
+    </div>
+
+    <!-- TAGLINE -->
+    <div class="tagline-wrap">
+      <div class="tagline-line">
+        <span class="tagline-text">OFFICIAL LINK</span>
+      </div>
+      <div style="overflow:hidden;">
+        <div class="typing-text">Link Resmi Situs Slot Gacor Auto Cuan</div>
+      </div>
+    </div>
+
+    <!-- BANNER -->
+    <div class="banner-wrap">
+      <amp-img
+        src="https://i.imgur.com/IA1VryV.jpeg"
+        width="300" height="300"
+        layout="intrinsic">
+      </amp-img>
+      <div class="banner-shimmer"></div>
+    </div>
+
+    <!-- STATS ROW -->
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-value">98%</span>
+        <span class="stat-label">Win Rate</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value">x500</span>
+        <span class="stat-label">Max Multi</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value">24/7</span>
+        <span class="stat-label">Support</span>
+      </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="btn-group">
+      <a href="https://slotku.vercel.app/" target="_blank" rel="noreferrer noopener" class="btn btn-primary">
+        <span class="btn-icon">▶</span> DAFTAR AUTO WD
+      </a>
+      <a href="https://slotku.vercel.app/" target="_blank" rel="noreferrer noopener" class="btn btn-secondary">
+        <span class="btn-icon">◈</span> LOGIN JACKPOT
+      </a>
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="bottom-bar">
+      <div class="bottom-line"></div>
+      <p class="copyright">© 2026 · SLOT GACOR · ALL RIGHTS RESERVED</p>
+      <div class="bottom-line"></div>
+    </div>
+
+  </div>
+
+</body>
+</html>
